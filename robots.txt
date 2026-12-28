@@ -6,3 +6,4 @@ Allow: /
 
 Sitemap: https://globtechco.github.io/AutoGlob/sitemap.xml
 Sitemap: https://globtechco.github.io/ttn-finans/sitemap.xml
+Sitemap: https://globtechco.github.io/ttn-finans/sitemap-index.xml
